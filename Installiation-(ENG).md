@@ -5,10 +5,7 @@
     ```bash 
       bash <(curl https://raw.githubusercontent.com/AUCyberClub/axion/master/Installiation.sh)
     ```      
-- Run Intalliation.sh on terminal  
-    ```bash 
-      ./Installiation.sh
-    ```  
+ 
 ##  :wrench: Manually Install
 
 - Download Git, Binwalk, Exiftool, Volatility and Pip
