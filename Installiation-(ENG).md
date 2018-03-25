@@ -1,6 +1,6 @@
 ## :white_check_mark: Installiation With Script
 
-- Download Installiation.sh  
+- Open the terminal and type the following command :arrow_heading_down:  
   
     ```bash 
       bash <(curl https://raw.githubusercontent.com/AUCyberClub/axion/master/Installiation.sh)
