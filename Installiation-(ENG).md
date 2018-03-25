@@ -3,7 +3,7 @@
 - Download Installiation.sh  
   
     ```bash 
-      bash <(curl https://raw.githubusercontent.com/AUCyberClub/axion/semarnek-patch-1/Installiation.sh)
+      bash <(curl https://raw.githubusercontent.com/AUCyberClub/axion/master/Installiation.sh)
     ```      
 - Run Intalliation.sh on terminal  
     ```bash 
