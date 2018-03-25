@@ -1,6 +1,6 @@
 ## :white_check_mark: Script İle Kurulum  
 
-- Installiation.sh'ı indirin  
+- Terminale aşağıdaki komutu girin :arrow_heading_down:  
     ```bash 
       bash <(curl https://raw.githubusercontent.com/AUCyberClub/axion/master/Installiation.sh)
     ``` 
