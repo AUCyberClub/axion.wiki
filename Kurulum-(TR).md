@@ -1,4 +1,12 @@
-## ⚙ Manuel Kurulum
+## :white_check_mark: Script İle Kurulum  
+
+- Installiation.sh'ı indirin  
+    ```bash 
+      bash <(curl https://raw.githubusercontent.com/AUCyberClub/axion/master/Installiation.sh)
+    ``` 
+
+
+## :wrench: Manuel Kurulum
 
 - Git, Binwalk, Exiftool, Volatility ve Pip'i indirin
     ```bash
