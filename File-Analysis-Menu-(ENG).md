@@ -1,5 +1,3 @@
-## File Analysis Menu
-
 **In this menu:**
 * You can find file extensions easily
 
