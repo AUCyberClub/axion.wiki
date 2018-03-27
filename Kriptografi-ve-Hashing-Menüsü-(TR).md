@@ -1,4 +1,4 @@
-**Bu menüde : **
+**Bu menüde :**
 * Bir Hash'in tipini bulabilirsiniz
 
 <img src="https://github.com/AUCyberClub/axion/blob/master/screenshots/hash_ident.png"></img>
