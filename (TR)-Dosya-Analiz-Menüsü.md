@@ -11,5 +11,6 @@
  
 <img src="https://github.com/AUCyberClub/axion/blob/master/screenshots/exiftool.png"></img>  
 
+* Pdf-parser yardımı ile pdf analizi yapabilirsiniz.
 
 
