@@ -27,3 +27,24 @@
     ```bash
       sudo pip install -r requirements.txt
     ```
+
+- John Jumbo'yu indirin
+    ```bash
+      wget http://download.openwall.net/pub/projects/john/contrib/linux/john-1.7.9-jumbo-5-Linux-x86-64.tar.gz
+    ```
+
+- tar Arşivini çıkartın
+    ```bash
+      tar -xvf john-1.7.9-jumbo-5-Linux-x86-64.tar.gz
+    ```
+
+- Binary klasörünü taşıyın ve yeniden adlandırın
+    ```bash
+      mv john-1.7.9-jumbo-5-Linux-x86-64/run ./john_files
+    ```
+
+- Gerekli izinleri verin ve eski dosyaları silin
+    ```bash
+      chmod +x john_files/*
+      rm -rf john-1.7.9-jumbo*
+    ```
