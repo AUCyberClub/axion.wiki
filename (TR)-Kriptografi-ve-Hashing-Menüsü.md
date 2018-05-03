@@ -3,8 +3,8 @@
 
 <img src="https://github.com/AUCyberClub/axion/blob/master/screenshots/hash_ident.png"></img>
 
-* Zip, Rar ve TruCrypt dosyalarına John yardımı ile kaba kuvvet saldırısı uygulayabilirsiniz(Sadece Kali Linux'ta)
-* Ham Hash'e kaba kuvvet saldırısı yapabilirsiniz(Sadece Kali Linux'ta)
+* Zip, Rar ve TruCrypt dosyalarına John yardımı ile kaba kuvvet saldırısı uygulayabilirsiniz
+* Ham Hash'e kaba kuvvet saldırısı yapabilirsiniz
 * Vigenere şifrelerini çözebilirsiniz
 
 <img src="https://github.com/AUCyberClub/axion/blob/master/screenshots/vigenere.png"></img> 
