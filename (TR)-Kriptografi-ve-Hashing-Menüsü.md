@@ -1,4 +1,7 @@
-**Bu menüde :**
+**Kriptografi ve Hashing :**
+Kriptografi en basit tanımıyla var olan bir verinin, okunabilirliğini kısıtlamak amacıyla kullanılan algoritmalar bütünüdür. Verinin okunabilirliğini kısıtlayarak veri güvenliğini sağlar.Genelde veriyi bozmadan verinin formu değiştirilir. Böylece hem veri güvenliği sağlanır hem de veri kaybı yaşanmaz.CTF'lerde kendine ait geniş bir kategoriye sahiptir ve *Crypto* soruları olarak geçer. Bu sorularda amacımız genelde formu değiştirilmiş verileri okunabilir formlarına geri çevirerek *FLAG'i* elde etmektir. Hashing Kriptografi'nin alt kategorilerinden biridir. Axion bir çok Kriptografi toolunu kontrol edebilir.
+
+**Axion Kriptografi ve Hashing Menüsünde :**
 * Bir Hash'in tipini bulabilirsiniz
 
 <img src="https://github.com/AUCyberClub/axion/blob/master/screenshots/hash_ident.png"></img>
