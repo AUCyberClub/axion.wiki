@@ -1,5 +1,5 @@
 **Dosya Analizi:**
-Dosya analizi adından da anlaşılacağı üzere bir dosyanın enine boyuna incelenmesidir. CTF'lerde özellikle forensic bölümü altında kendilerine yer bulurlar. Axion altında bulundurduğu ve kontrol ettiği bir kaç basit tool yardımıyla basit düzeyde dosya analizi yapabilir dosyaların String'lerine bakabilir ve Metadata'larında arama yapabilirsiniz.
+CTF'lerde özellikle forensic bölümü altında kendilerine yer bulurlar. CTF’lerde çok farklı kategoriler altında dosya analizi soruları sorulabildiği gibi genellikle Forensics kategorisinde rastlamak mümkündür. Axion altında bulundurduğu ve kontrol ettiği bir kaç basit tool yardımıyla basit düzeyde dosya analizi yapabilir dosyaların String'lerine bakabilir ve Metadata'larında arama yapabilirsiniz. Axion bu analizleri yapmak için bazı basit araçlardan yardım alarak dosya analizi yapabilir, binary dosyalarda string kontrolü yapabildiği gibi meta-data analizi de gerçekleştirir.
 
 **Axion Dosya Analizi Menüsünde:**
 * Dosya uzantılarını kolaylıkla bulabilirsiniz
