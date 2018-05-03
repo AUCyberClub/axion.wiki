@@ -3,8 +3,8 @@
 
 <img src="https://github.com/AUCyberClub/axion/blob/master/screenshots/hash_ident.png"></img>
 
-* You can do brute force attack to zip, Rar or TrueCrypt files with John (Only in Kali Linux)
-* You can do brute force attack to raw hash (Only in Kali Linux)
+* You can do brute force attack to zip, Rar or TrueCrypt files with John 
+* You can do brute force attack to raw hash 
 * You can decrypt Vigenere 
 
 <img src="https://github.com/AUCyberClub/axion/blob/master/screenshots/vigenere.png"></img> 
