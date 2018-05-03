@@ -1,5 +1,6 @@
 **RAM Dump Analizi:**
 Bir benzetme yaparsak Ram Dump çalışan bilgisayarlardan alınan Ram screenshotlarıdır diyebiliriz. Anlık bir zamanda Ram'de bulunan bütün verilerin toplandığı genelde tek bir dosyaya Ram Dump denir. CTF'lerde crypto ve forensic altında ya da kendine ait bir kategoride sorularla karşımıza çıkar. Genelde amaç içlerinde bir yerlerde gizli olan Flag'i almaktır. Axion bu iş için Volatility toolunu kontrol eder.
+
 **Axion Dosya Analizi Menüsünde:**
 * RAM Dump dosyasının işletim sistemini bulabilirsiniz
 
