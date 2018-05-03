@@ -22,6 +22,8 @@
 
 <img src="https://github.com/AUCyberClub/axion/blob/master/screenshots/caesar.png"></img>  
 
+* You can decode QRCodes
+
 
 
 
