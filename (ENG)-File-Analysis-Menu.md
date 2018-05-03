@@ -11,5 +11,7 @@
  
 <img src="https://github.com/AUCyberClub/axion/blob/master/screenshots/exiftool.png"></img>  
 
+* With pdf-parser you can analyse pdfs.
+
 
 
